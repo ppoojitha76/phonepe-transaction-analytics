@@ -1,0 +1,801 @@
+State,District,Year,Quarter,Transaction_type,Transaction_count,Transaction_amount
+Karnataka,Bengaluru Urban,2023,Q1,Peer to Peer,1545763,6531168469
+Karnataka,Bengaluru Urban,2023,Q1,Merchant Payments,615779,718587914
+Karnataka,Bengaluru Urban,2023,Q1,Recharge & Bills,1258717,1180498833
+Karnataka,Bengaluru Urban,2023,Q1,Financial Services,1182764,6728977702
+Karnataka,Bengaluru Urban,2023,Q1,Others,1168951,3294669241
+Karnataka,Mysuru,2023,Q1,Peer to Peer,407150,2043185258
+Karnataka,Mysuru,2023,Q1,Merchant Payments,1070538,4340909853
+Karnataka,Mysuru,2023,Q1,Recharge & Bills,1070334,4482259969
+Karnataka,Mysuru,2023,Q1,Financial Services,482086,1072447484
+Karnataka,Mysuru,2023,Q1,Others,489663,1352325435
+Maharashtra,Mumbai Suburban,2023,Q1,Peer to Peer,858383,2188946966
+Maharashtra,Mumbai Suburban,2023,Q1,Merchant Payments,893551,2505572787
+Maharashtra,Mumbai Suburban,2023,Q1,Recharge & Bills,917851,2360022328
+Maharashtra,Mumbai Suburban,2023,Q1,Financial Services,522783,1766690132
+Maharashtra,Mumbai Suburban,2023,Q1,Others,928436,2424471667
+Maharashtra,Pune,2023,Q1,Peer to Peer,247160,734885614
+Maharashtra,Pune,2023,Q1,Merchant Payments,931138,3398145105
+Maharashtra,Pune,2023,Q1,Recharge & Bills,530275,1991874886
+Maharashtra,Pune,2023,Q1,Financial Services,642592,2958858770
+Maharashtra,Pune,2023,Q1,Others,312363,655989018
+Maharashtra,Thane,2023,Q1,Peer to Peer,430212,2426369046
+Maharashtra,Thane,2023,Q1,Merchant Payments,779737,2363202682
+Maharashtra,Thane,2023,Q1,Recharge & Bills,707118,3340158809
+Maharashtra,Thane,2023,Q1,Financial Services,269715,1481618697
+Maharashtra,Thane,2023,Q1,Others,541259,2759110416
+Tamil Nadu,Chennai,2023,Q1,Peer to Peer,1211514,3421132269
+Tamil Nadu,Chennai,2023,Q1,Merchant Payments,312209,1719642887
+Tamil Nadu,Chennai,2023,Q1,Recharge & Bills,393987,969377795
+Tamil Nadu,Chennai,2023,Q1,Financial Services,1266954,7276315941
+Tamil Nadu,Chennai,2023,Q1,Others,884106,3612062365
+Tamil Nadu,Coimbatore,2023,Q1,Peer to Peer,373563,1374433861
+Tamil Nadu,Coimbatore,2023,Q1,Merchant Payments,211577,1210265214
+Tamil Nadu,Coimbatore,2023,Q1,Recharge & Bills,447905,622595085
+Tamil Nadu,Coimbatore,2023,Q1,Financial Services,510100,2992292858
+Tamil Nadu,Coimbatore,2023,Q1,Others,537119,585744385
+Telangana,Hyderabad,2023,Q1,Peer to Peer,1131146,2968984586
+Telangana,Hyderabad,2023,Q1,Merchant Payments,394910,609565994
+Telangana,Hyderabad,2023,Q1,Recharge & Bills,1010586,4057233902
+Telangana,Hyderabad,2023,Q1,Financial Services,379678,469796620
+Telangana,Hyderabad,2023,Q1,Others,952747,1122686227
+Gujarat,Ahmedabad,2023,Q1,Peer to Peer,103729,128743882
+Gujarat,Ahmedabad,2023,Q1,Merchant Payments,352389,967733539
+Gujarat,Ahmedabad,2023,Q1,Recharge & Bills,183190,920815114
+Gujarat,Ahmedabad,2023,Q1,Financial Services,341570,2024555593
+Gujarat,Ahmedabad,2023,Q1,Others,288318,794762938
+Gujarat,Surat,2023,Q1,Peer to Peer,1140688,3428856167
+Gujarat,Surat,2023,Q1,Merchant Payments,1605065,2212143772
+Gujarat,Surat,2023,Q1,Recharge & Bills,1052899,904481254
+Gujarat,Surat,2023,Q1,Financial Services,1020916,1115633557
+Gujarat,Surat,2023,Q1,Others,554014,781789367
+Rajasthan,Jaipur,2023,Q1,Peer to Peer,1072939,4658062761
+Rajasthan,Jaipur,2023,Q1,Merchant Payments,550440,1585905183
+Rajasthan,Jaipur,2023,Q1,Recharge & Bills,798136,982533249
+Rajasthan,Jaipur,2023,Q1,Financial Services,850370,2609739885
+Rajasthan,Jaipur,2023,Q1,Others,1132641,6665686835
+West Bengal,Kolkata,2023,Q1,Peer to Peer,220781,226451555
+West Bengal,Kolkata,2023,Q1,Merchant Payments,435489,2429768075
+West Bengal,Kolkata,2023,Q1,Recharge & Bills,195921,865214141
+West Bengal,Kolkata,2023,Q1,Financial Services,132590,220672221
+West Bengal,Kolkata,2023,Q1,Others,183016,426677741
+Delhi,New Delhi,2023,Q1,Peer to Peer,830859,2324618456
+Delhi,New Delhi,2023,Q1,Merchant Payments,864467,4805850909
+Delhi,New Delhi,2023,Q1,Recharge & Bills,1049844,1155765142
+Delhi,New Delhi,2023,Q1,Financial Services,577890,783116967
+Delhi,New Delhi,2023,Q1,Others,528650,889366662
+Uttar Pradesh,Lucknow,2023,Q1,Peer to Peer,423386,1116651609
+Uttar Pradesh,Lucknow,2023,Q1,Merchant Payments,490213,590324353
+Uttar Pradesh,Lucknow,2023,Q1,Recharge & Bills,707890,4196581364
+Uttar Pradesh,Lucknow,2023,Q1,Financial Services,554003,1987597175
+Uttar Pradesh,Lucknow,2023,Q1,Others,337498,1698200196
+Kerala,Ernakulam,2023,Q1,Peer to Peer,310772,371758510
+Kerala,Ernakulam,2023,Q1,Merchant Payments,894967,2654940279
+Kerala,Ernakulam,2023,Q1,Recharge & Bills,634928,3542719234
+Kerala,Ernakulam,2023,Q1,Financial Services,274276,1469746269
+Kerala,Ernakulam,2023,Q1,Others,613528,1016700659
+Andhra Pradesh,Visakhapatnam,2023,Q1,Peer to Peer,481263,2855735653
+Andhra Pradesh,Visakhapatnam,2023,Q1,Merchant Payments,194233,755465314
+Andhra Pradesh,Visakhapatnam,2023,Q1,Recharge & Bills,294444,1720599669
+Andhra Pradesh,Visakhapatnam,2023,Q1,Financial Services,494988,2553796174
+Andhra Pradesh,Visakhapatnam,2023,Q1,Others,332621,983580723
+Bihar,Patna,2023,Q1,Peer to Peer,47649,252375613
+Bihar,Patna,2023,Q1,Merchant Payments,149862,898951987
+Bihar,Patna,2023,Q1,Recharge & Bills,174687,644288431
+Bihar,Patna,2023,Q1,Financial Services,143929,822234971
+Bihar,Patna,2023,Q1,Others,154827,323001655
+Madhya Pradesh,Indore,2023,Q1,Peer to Peer,234751,523167333
+Madhya Pradesh,Indore,2023,Q1,Merchant Payments,215801,1158149470
+Madhya Pradesh,Indore,2023,Q1,Recharge & Bills,451423,471223149
+Madhya Pradesh,Indore,2023,Q1,Financial Services,242135,221640853
+Madhya Pradesh,Indore,2023,Q1,Others,340491,1115549173
+Odisha,Khordha,2023,Q1,Peer to Peer,524449,2645953148
+Odisha,Khordha,2023,Q1,Merchant Payments,1097625,1382703196
+Odisha,Khordha,2023,Q1,Recharge & Bills,944688,3653836534
+Odisha,Khordha,2023,Q1,Financial Services,674011,2013126651
+Odisha,Khordha,2023,Q1,Others,938481,3870932925
+Punjab,Ludhiana,2023,Q1,Peer to Peer,279679,422072437
+Punjab,Ludhiana,2023,Q1,Merchant Payments,170709,447779148
+Punjab,Ludhiana,2023,Q1,Recharge & Bills,486697,1382058400
+Punjab,Ludhiana,2023,Q1,Financial Services,402977,2217028422
+Punjab,Ludhiana,2023,Q1,Others,353979,1229278923
+Karnataka,Bengaluru Urban,2023,Q2,Peer to Peer,832116,1954964300
+Karnataka,Bengaluru Urban,2023,Q2,Merchant Payments,565354,2503239237
+Karnataka,Bengaluru Urban,2023,Q2,Recharge & Bills,753509,2402641360
+Karnataka,Bengaluru Urban,2023,Q2,Financial Services,784966,3766559075
+Karnataka,Bengaluru Urban,2023,Q2,Others,249981,259599915
+Karnataka,Mysuru,2023,Q2,Peer to Peer,428745,809247661
+Karnataka,Mysuru,2023,Q2,Merchant Payments,583427,1502983035
+Karnataka,Mysuru,2023,Q2,Recharge & Bills,555195,1772526453
+Karnataka,Mysuru,2023,Q2,Financial Services,586834,1690998872
+Karnataka,Mysuru,2023,Q2,Others,662033,1149520877
+Maharashtra,Mumbai Suburban,2023,Q2,Peer to Peer,599287,2085055801
+Maharashtra,Mumbai Suburban,2023,Q2,Merchant Payments,649863,2554003218
+Maharashtra,Mumbai Suburban,2023,Q2,Recharge & Bills,266284,1350941629
+Maharashtra,Mumbai Suburban,2023,Q2,Financial Services,328349,856209391
+Maharashtra,Mumbai Suburban,2023,Q2,Others,167968,613640787
+Maharashtra,Pune,2023,Q2,Peer to Peer,391169,1053888801
+Maharashtra,Pune,2023,Q2,Merchant Payments,622372,2732246133
+Maharashtra,Pune,2023,Q2,Recharge & Bills,261185,1294676826
+Maharashtra,Pune,2023,Q2,Financial Services,719251,881188180
+Maharashtra,Pune,2023,Q2,Others,910448,5088071863
+Maharashtra,Thane,2023,Q2,Peer to Peer,235651,1252524125
+Maharashtra,Thane,2023,Q2,Merchant Payments,300240,1172691211
+Maharashtra,Thane,2023,Q2,Recharge & Bills,1011189,3630442905
+Maharashtra,Thane,2023,Q2,Financial Services,962137,1951027154
+Maharashtra,Thane,2023,Q2,Others,832769,2966807783
+Tamil Nadu,Chennai,2023,Q2,Peer to Peer,313843,1372517235
+Tamil Nadu,Chennai,2023,Q2,Merchant Payments,833724,3916839025
+Tamil Nadu,Chennai,2023,Q2,Recharge & Bills,238823,1268034993
+Tamil Nadu,Chennai,2023,Q2,Financial Services,475385,1362097788
+Tamil Nadu,Chennai,2023,Q2,Others,293197,1358823569
+Tamil Nadu,Coimbatore,2023,Q2,Peer to Peer,292639,724226409
+Tamil Nadu,Coimbatore,2023,Q2,Merchant Payments,469662,1175557519
+Tamil Nadu,Coimbatore,2023,Q2,Recharge & Bills,384853,2090037296
+Tamil Nadu,Coimbatore,2023,Q2,Financial Services,823145,3565314328
+Tamil Nadu,Coimbatore,2023,Q2,Others,1004055,3405653586
+Telangana,Hyderabad,2023,Q2,Peer to Peer,1178468,5458047286
+Telangana,Hyderabad,2023,Q2,Merchant Payments,1143057,4400751458
+Telangana,Hyderabad,2023,Q2,Recharge & Bills,1152046,3190726940
+Telangana,Hyderabad,2023,Q2,Financial Services,848210,4646635577
+Telangana,Hyderabad,2023,Q2,Others,1209727,2504904770
+Gujarat,Ahmedabad,2023,Q2,Peer to Peer,495518,1957310500
+Gujarat,Ahmedabad,2023,Q2,Merchant Payments,206086,273943701
+Gujarat,Ahmedabad,2023,Q2,Recharge & Bills,173497,360696825
+Gujarat,Ahmedabad,2023,Q2,Financial Services,176519,312464847
+Gujarat,Ahmedabad,2023,Q2,Others,224576,382125652
+Gujarat,Surat,2023,Q2,Peer to Peer,551043,588791916
+Gujarat,Surat,2023,Q2,Merchant Payments,152224,673469360
+Gujarat,Surat,2023,Q2,Recharge & Bills,626028,3419598674
+Gujarat,Surat,2023,Q2,Financial Services,422156,2351601924
+Gujarat,Surat,2023,Q2,Others,145960,856836176
+Rajasthan,Jaipur,2023,Q2,Peer to Peer,358847,1534768790
+Rajasthan,Jaipur,2023,Q2,Merchant Payments,941447,3478803927
+Rajasthan,Jaipur,2023,Q2,Recharge & Bills,666647,1503883158
+Rajasthan,Jaipur,2023,Q2,Financial Services,818640,1451143770
+Rajasthan,Jaipur,2023,Q2,Others,476207,1434463812
+West Bengal,Kolkata,2023,Q2,Peer to Peer,340653,1525306679
+West Bengal,Kolkata,2023,Q2,Merchant Payments,438766,550172607
+West Bengal,Kolkata,2023,Q2,Recharge & Bills,330865,1868220811
+West Bengal,Kolkata,2023,Q2,Financial Services,254391,989121078
+West Bengal,Kolkata,2023,Q2,Others,274426,867788101
+Delhi,New Delhi,2023,Q2,Peer to Peer,1020293,1886520128
+Delhi,New Delhi,2023,Q2,Merchant Payments,1184040,1488236663
+Delhi,New Delhi,2023,Q2,Recharge & Bills,525250,427604279
+Delhi,New Delhi,2023,Q2,Financial Services,498537,1625462063
+Delhi,New Delhi,2023,Q2,Others,1089316,5370660273
+Uttar Pradesh,Lucknow,2023,Q2,Peer to Peer,834681,2440853577
+Uttar Pradesh,Lucknow,2023,Q2,Merchant Payments,984407,5860010748
+Uttar Pradesh,Lucknow,2023,Q2,Recharge & Bills,401454,1112825928
+Uttar Pradesh,Lucknow,2023,Q2,Financial Services,979211,4457664256
+Uttar Pradesh,Lucknow,2023,Q2,Others,275798,1341447081
+Kerala,Ernakulam,2023,Q2,Peer to Peer,588674,2918406149
+Kerala,Ernakulam,2023,Q2,Merchant Payments,630643,1115800400
+Kerala,Ernakulam,2023,Q2,Recharge & Bills,299167,1225251770
+Kerala,Ernakulam,2023,Q2,Financial Services,677169,1655151521
+Kerala,Ernakulam,2023,Q2,Others,497463,2164713592
+Andhra Pradesh,Visakhapatnam,2023,Q2,Peer to Peer,799787,2207500922
+Andhra Pradesh,Visakhapatnam,2023,Q2,Merchant Payments,825392,1953839008
+Andhra Pradesh,Visakhapatnam,2023,Q2,Recharge & Bills,1135255,3875926349
+Andhra Pradesh,Visakhapatnam,2023,Q2,Financial Services,574757,3148396871
+Andhra Pradesh,Visakhapatnam,2023,Q2,Others,739709,2682536105
+Bihar,Patna,2023,Q2,Peer to Peer,216536,784470175
+Bihar,Patna,2023,Q2,Merchant Payments,300007,759210340
+Bihar,Patna,2023,Q2,Recharge & Bills,423262,1865455970
+Bihar,Patna,2023,Q2,Financial Services,190858,1024692057
+Bihar,Patna,2023,Q2,Others,326344,1519326061
+Madhya Pradesh,Indore,2023,Q2,Peer to Peer,1323157,2102111929
+Madhya Pradesh,Indore,2023,Q2,Merchant Payments,741551,1551431124
+Madhya Pradesh,Indore,2023,Q2,Recharge & Bills,1268700,1236181519
+Madhya Pradesh,Indore,2023,Q2,Financial Services,1056417,5033600050
+Madhya Pradesh,Indore,2023,Q2,Others,1430689,3689496693
+Odisha,Khordha,2023,Q2,Peer to Peer,1076084,2980615092
+Odisha,Khordha,2023,Q2,Merchant Payments,973381,3835686610
+Odisha,Khordha,2023,Q2,Recharge & Bills,1031901,3722351002
+Odisha,Khordha,2023,Q2,Financial Services,1011315,2959681025
+Odisha,Khordha,2023,Q2,Others,1380260,1191793745
+Punjab,Ludhiana,2023,Q2,Peer to Peer,1088625,3943181665
+Punjab,Ludhiana,2023,Q2,Merchant Payments,602548,1565190233
+Punjab,Ludhiana,2023,Q2,Recharge & Bills,525372,2902124939
+Punjab,Ludhiana,2023,Q2,Financial Services,967085,2789486440
+Punjab,Ludhiana,2023,Q2,Others,833639,4773311346
+Karnataka,Bengaluru Urban,2023,Q3,Peer to Peer,1732318,2639020533
+Karnataka,Bengaluru Urban,2023,Q3,Merchant Payments,569373,1213493723
+Karnataka,Bengaluru Urban,2023,Q3,Recharge & Bills,1465969,5692954433
+Karnataka,Bengaluru Urban,2023,Q3,Financial Services,571406,3187018516
+Karnataka,Bengaluru Urban,2023,Q3,Others,1557720,1432662414
+Karnataka,Mysuru,2023,Q3,Peer to Peer,625786,2375921376
+Karnataka,Mysuru,2023,Q3,Merchant Payments,1259019,3783955782
+Karnataka,Mysuru,2023,Q3,Recharge & Bills,1439894,8147940383
+Karnataka,Mysuru,2023,Q3,Financial Services,1703579,5356673724
+Karnataka,Mysuru,2023,Q3,Others,570991,3380937197
+Maharashtra,Mumbai Suburban,2023,Q3,Peer to Peer,691892,3566670120
+Maharashtra,Mumbai Suburban,2023,Q3,Merchant Payments,900951,2179860109
+Maharashtra,Mumbai Suburban,2023,Q3,Recharge & Bills,750777,2973865872
+Maharashtra,Mumbai Suburban,2023,Q3,Financial Services,968560,4523270302
+Maharashtra,Mumbai Suburban,2023,Q3,Others,719502,3523046882
+Maharashtra,Pune,2023,Q3,Peer to Peer,258946,743298590
+Maharashtra,Pune,2023,Q3,Merchant Payments,342780,1913826162
+Maharashtra,Pune,2023,Q3,Recharge & Bills,264228,688091103
+Maharashtra,Pune,2023,Q3,Financial Services,425056,1339578135
+Maharashtra,Pune,2023,Q3,Others,214173,675220108
+Maharashtra,Thane,2023,Q3,Peer to Peer,242023,920579535
+Maharashtra,Thane,2023,Q3,Merchant Payments,205260,200368989
+Maharashtra,Thane,2023,Q3,Recharge & Bills,270134,1312467022
+Maharashtra,Thane,2023,Q3,Financial Services,255073,495990854
+Maharashtra,Thane,2023,Q3,Others,226224,787011385
+Tamil Nadu,Chennai,2023,Q3,Peer to Peer,1681456,2645007944
+Tamil Nadu,Chennai,2023,Q3,Merchant Payments,950702,1182500520
+Tamil Nadu,Chennai,2023,Q3,Recharge & Bills,1729336,5899481134
+Tamil Nadu,Chennai,2023,Q3,Financial Services,1192431,1369861969
+Tamil Nadu,Chennai,2023,Q3,Others,1399142,2646489802
+Tamil Nadu,Coimbatore,2023,Q3,Peer to Peer,173528,702766732
+Tamil Nadu,Coimbatore,2023,Q3,Merchant Payments,152985,787893713
+Tamil Nadu,Coimbatore,2023,Q3,Recharge & Bills,200588,467175937
+Tamil Nadu,Coimbatore,2023,Q3,Financial Services,229324,812671097
+Tamil Nadu,Coimbatore,2023,Q3,Others,188559,622557204
+Telangana,Hyderabad,2023,Q3,Peer to Peer,1129633,1815601824
+Telangana,Hyderabad,2023,Q3,Merchant Payments,631142,3333240922
+Telangana,Hyderabad,2023,Q3,Recharge & Bills,1639688,4494726592
+Telangana,Hyderabad,2023,Q3,Financial Services,748359,3104790041
+Telangana,Hyderabad,2023,Q3,Others,930472,867208324
+Gujarat,Ahmedabad,2023,Q3,Peer to Peer,752159,2759639400
+Gujarat,Ahmedabad,2023,Q3,Merchant Payments,587587,1069283841
+Gujarat,Ahmedabad,2023,Q3,Recharge & Bills,856312,3334697025
+Gujarat,Ahmedabad,2023,Q3,Financial Services,678774,2552941162
+Gujarat,Ahmedabad,2023,Q3,Others,1264231,4671273166
+Gujarat,Surat,2023,Q3,Peer to Peer,114281,235932598
+Gujarat,Surat,2023,Q3,Merchant Payments,294141,1544128957
+Gujarat,Surat,2023,Q3,Recharge & Bills,325316,932145617
+Gujarat,Surat,2023,Q3,Financial Services,278495,519648927
+Gujarat,Surat,2023,Q3,Others,170220,929562271
+Rajasthan,Jaipur,2023,Q3,Peer to Peer,265282,498997703
+Rajasthan,Jaipur,2023,Q3,Merchant Payments,224304,391066007
+Rajasthan,Jaipur,2023,Q3,Recharge & Bills,610974,1827672305
+Rajasthan,Jaipur,2023,Q3,Financial Services,826108,4172429062
+Rajasthan,Jaipur,2023,Q3,Others,443368,952798653
+West Bengal,Kolkata,2023,Q3,Peer to Peer,759132,742420601
+West Bengal,Kolkata,2023,Q3,Merchant Payments,1297485,3366972476
+West Bengal,Kolkata,2023,Q3,Recharge & Bills,1232067,3309752161
+West Bengal,Kolkata,2023,Q3,Financial Services,1332501,2586990369
+West Bengal,Kolkata,2023,Q3,Others,1463153,7103235631
+Delhi,New Delhi,2023,Q3,Peer to Peer,1594372,5316660202
+Delhi,New Delhi,2023,Q3,Merchant Payments,1630077,8083955011
+Delhi,New Delhi,2023,Q3,Recharge & Bills,987629,905498170
+Delhi,New Delhi,2023,Q3,Financial Services,773357,2796843979
+Delhi,New Delhi,2023,Q3,Others,1272710,2724892427
+Uttar Pradesh,Lucknow,2023,Q3,Peer to Peer,961371,2877249252
+Uttar Pradesh,Lucknow,2023,Q3,Merchant Payments,437687,2399827301
+Uttar Pradesh,Lucknow,2023,Q3,Recharge & Bills,1008520,4389639831
+Uttar Pradesh,Lucknow,2023,Q3,Financial Services,1142676,4061345579
+Uttar Pradesh,Lucknow,2023,Q3,Others,1134986,3847684166
+Kerala,Ernakulam,2023,Q3,Peer to Peer,960718,4022897121
+Kerala,Ernakulam,2023,Q3,Merchant Payments,1272002,2382956606
+Kerala,Ernakulam,2023,Q3,Recharge & Bills,347125,524785406
+Kerala,Ernakulam,2023,Q3,Financial Services,1351389,7222131477
+Kerala,Ernakulam,2023,Q3,Others,1009558,3960180723
+Andhra Pradesh,Visakhapatnam,2023,Q3,Peer to Peer,1099813,4158536771
+Andhra Pradesh,Visakhapatnam,2023,Q3,Merchant Payments,1578141,4581002141
+Andhra Pradesh,Visakhapatnam,2023,Q3,Recharge & Bills,1484661,4445947286
+Andhra Pradesh,Visakhapatnam,2023,Q3,Financial Services,904490,5232349217
+Andhra Pradesh,Visakhapatnam,2023,Q3,Others,668687,849066786
+Bihar,Patna,2023,Q3,Peer to Peer,1070068,3288753048
+Bihar,Patna,2023,Q3,Merchant Payments,1144121,5208005472
+Bihar,Patna,2023,Q3,Recharge & Bills,856055,4910669916
+Bihar,Patna,2023,Q3,Financial Services,654239,3769235793
+Bihar,Patna,2023,Q3,Others,407206,1350101957
+Madhya Pradesh,Indore,2023,Q3,Peer to Peer,207360,448679975
+Madhya Pradesh,Indore,2023,Q3,Merchant Payments,564419,602468872
+Madhya Pradesh,Indore,2023,Q3,Recharge & Bills,501915,1959266768
+Madhya Pradesh,Indore,2023,Q3,Financial Services,399259,1919934104
+Madhya Pradesh,Indore,2023,Q3,Others,255113,303767249
+Odisha,Khordha,2023,Q3,Peer to Peer,808599,3541414944
+Odisha,Khordha,2023,Q3,Merchant Payments,746647,1553989362
+Odisha,Khordha,2023,Q3,Recharge & Bills,1139082,5646386838
+Odisha,Khordha,2023,Q3,Financial Services,1012034,2241811885
+Odisha,Khordha,2023,Q3,Others,905350,2423680131
+Punjab,Ludhiana,2023,Q3,Peer to Peer,1402631,2120016276
+Punjab,Ludhiana,2023,Q3,Merchant Payments,1440682,4493818542
+Punjab,Ludhiana,2023,Q3,Recharge & Bills,556412,2013034587
+Punjab,Ludhiana,2023,Q3,Financial Services,1351352,6226448136
+Punjab,Ludhiana,2023,Q3,Others,1274628,5386161770
+Karnataka,Bengaluru Urban,2023,Q4,Peer to Peer,1228420,7246448794
+Karnataka,Bengaluru Urban,2023,Q4,Merchant Payments,1578621,6571258670
+Karnataka,Bengaluru Urban,2023,Q4,Recharge & Bills,1302036,1390962708
+Karnataka,Bengaluru Urban,2023,Q4,Financial Services,1271431,1309141994
+Karnataka,Bengaluru Urban,2023,Q4,Others,1163984,6979990915
+Karnataka,Mysuru,2023,Q4,Peer to Peer,1083188,1057753758
+Karnataka,Mysuru,2023,Q4,Merchant Payments,888262,2084053484
+Karnataka,Mysuru,2023,Q4,Recharge & Bills,1091151,6382690911
+Karnataka,Mysuru,2023,Q4,Financial Services,1108912,3621611144
+Karnataka,Mysuru,2023,Q4,Others,1035414,5375514208
+Maharashtra,Mumbai Suburban,2023,Q4,Peer to Peer,936275,3887079159
+Maharashtra,Mumbai Suburban,2023,Q4,Merchant Payments,1082346,2918465567
+Maharashtra,Mumbai Suburban,2023,Q4,Recharge & Bills,980008,3235517772
+Maharashtra,Mumbai Suburban,2023,Q4,Financial Services,1350892,4805634412
+Maharashtra,Mumbai Suburban,2023,Q4,Others,843186,2448042435
+Maharashtra,Pune,2023,Q4,Peer to Peer,227185,819082512
+Maharashtra,Pune,2023,Q4,Merchant Payments,403794,992329010
+Maharashtra,Pune,2023,Q4,Recharge & Bills,342564,1852272423
+Maharashtra,Pune,2023,Q4,Financial Services,338839,681537128
+Maharashtra,Pune,2023,Q4,Others,119129,634304045
+Maharashtra,Thane,2023,Q4,Peer to Peer,552720,1962417490
+Maharashtra,Thane,2023,Q4,Merchant Payments,583101,2888491578
+Maharashtra,Thane,2023,Q4,Recharge & Bills,610886,1602782478
+Maharashtra,Thane,2023,Q4,Financial Services,501973,1450722425
+Maharashtra,Thane,2023,Q4,Others,366359,1488527024
+Tamil Nadu,Chennai,2023,Q4,Peer to Peer,565559,1623773275
+Tamil Nadu,Chennai,2023,Q4,Merchant Payments,386340,984829497
+Tamil Nadu,Chennai,2023,Q4,Recharge & Bills,815321,3756847026
+Tamil Nadu,Chennai,2023,Q4,Financial Services,298364,963720489
+Tamil Nadu,Chennai,2023,Q4,Others,590767,3092472343
+Tamil Nadu,Coimbatore,2023,Q4,Peer to Peer,583699,594721914
+Tamil Nadu,Coimbatore,2023,Q4,Merchant Payments,346064,2054290037
+Tamil Nadu,Coimbatore,2023,Q4,Recharge & Bills,797577,2232018090
+Tamil Nadu,Coimbatore,2023,Q4,Financial Services,1075021,2080079866
+Tamil Nadu,Coimbatore,2023,Q4,Others,1372777,6711498619
+Telangana,Hyderabad,2023,Q4,Peer to Peer,742594,3988780698
+Telangana,Hyderabad,2023,Q4,Merchant Payments,1290952,4170404761
+Telangana,Hyderabad,2023,Q4,Recharge & Bills,946303,1578978966
+Telangana,Hyderabad,2023,Q4,Financial Services,1339257,2684798928
+Telangana,Hyderabad,2023,Q4,Others,1288871,5385112575
+Gujarat,Ahmedabad,2023,Q4,Peer to Peer,648239,924234249
+Gujarat,Ahmedabad,2023,Q4,Merchant Payments,197439,552290424
+Gujarat,Ahmedabad,2023,Q4,Recharge & Bills,191564,1106819507
+Gujarat,Ahmedabad,2023,Q4,Financial Services,645686,3205186836
+Gujarat,Ahmedabad,2023,Q4,Others,532697,1025380422
+Gujarat,Surat,2023,Q4,Peer to Peer,1303700,7787678907
+Gujarat,Surat,2023,Q4,Merchant Payments,500787,1432480429
+Gujarat,Surat,2023,Q4,Recharge & Bills,1123155,4963566993
+Gujarat,Surat,2023,Q4,Financial Services,479487,2417732763
+Gujarat,Surat,2023,Q4,Others,554622,1089195300
+Rajasthan,Jaipur,2023,Q4,Peer to Peer,592083,755338965
+Rajasthan,Jaipur,2023,Q4,Merchant Payments,792989,1729604343
+Rajasthan,Jaipur,2023,Q4,Recharge & Bills,287677,1559637983
+Rajasthan,Jaipur,2023,Q4,Financial Services,845814,4468489164
+Rajasthan,Jaipur,2023,Q4,Others,747086,3143183773
+West Bengal,Kolkata,2023,Q4,Peer to Peer,264847,599410469
+West Bengal,Kolkata,2023,Q4,Merchant Payments,140945,116480771
+West Bengal,Kolkata,2023,Q4,Recharge & Bills,254706,268377248
+West Bengal,Kolkata,2023,Q4,Financial Services,212825,1235030765
+West Bengal,Kolkata,2023,Q4,Others,104183,567932333
+Delhi,New Delhi,2023,Q4,Peer to Peer,1146825,3783433248
+Delhi,New Delhi,2023,Q4,Merchant Payments,1287760,6552562035
+Delhi,New Delhi,2023,Q4,Recharge & Bills,933329,4037286315
+Delhi,New Delhi,2023,Q4,Financial Services,1249106,2733727195
+Delhi,New Delhi,2023,Q4,Others,1702505,8421637302
+Uttar Pradesh,Lucknow,2023,Q4,Peer to Peer,263710,426727987
+Uttar Pradesh,Lucknow,2023,Q4,Merchant Payments,222377,564136240
+Uttar Pradesh,Lucknow,2023,Q4,Recharge & Bills,260498,1468289115
+Uttar Pradesh,Lucknow,2023,Q4,Financial Services,195807,868355453
+Uttar Pradesh,Lucknow,2023,Q4,Others,236411,1272958124
+Kerala,Ernakulam,2023,Q4,Peer to Peer,769872,732984254
+Kerala,Ernakulam,2023,Q4,Merchant Payments,739538,1087212053
+Kerala,Ernakulam,2023,Q4,Recharge & Bills,416139,1941805667
+Kerala,Ernakulam,2023,Q4,Financial Services,301226,1522224060
+Kerala,Ernakulam,2023,Q4,Others,743701,2557462957
+Andhra Pradesh,Visakhapatnam,2023,Q4,Peer to Peer,419626,519207768
+Andhra Pradesh,Visakhapatnam,2023,Q4,Merchant Payments,533915,1981460235
+Andhra Pradesh,Visakhapatnam,2023,Q4,Recharge & Bills,353360,974855180
+Andhra Pradesh,Visakhapatnam,2023,Q4,Financial Services,261816,1324038330
+Andhra Pradesh,Visakhapatnam,2023,Q4,Others,364167,827891187
+Bihar,Patna,2023,Q4,Peer to Peer,1078993,6266314882
+Bihar,Patna,2023,Q4,Merchant Payments,822123,3362182044
+Bihar,Patna,2023,Q4,Recharge & Bills,1582393,2109409915
+Bihar,Patna,2023,Q4,Financial Services,1589093,6955469207
+Bihar,Patna,2023,Q4,Others,469096,1109416988
+Madhya Pradesh,Indore,2023,Q4,Peer to Peer,1421511,4637799356
+Madhya Pradesh,Indore,2023,Q4,Merchant Payments,501083,595492535
+Madhya Pradesh,Indore,2023,Q4,Recharge & Bills,1624994,9666718057
+Madhya Pradesh,Indore,2023,Q4,Financial Services,1375508,4290186338
+Madhya Pradesh,Indore,2023,Q4,Others,1335221,5195155934
+Odisha,Khordha,2023,Q4,Peer to Peer,392056,358747889
+Odisha,Khordha,2023,Q4,Merchant Payments,757403,2530441455
+Odisha,Khordha,2023,Q4,Recharge & Bills,1303302,5673450800
+Odisha,Khordha,2023,Q4,Financial Services,906821,2015734917
+Odisha,Khordha,2023,Q4,Others,1580306,4766428518
+Punjab,Ludhiana,2023,Q4,Peer to Peer,508714,1801114787
+Punjab,Ludhiana,2023,Q4,Merchant Payments,496205,1166849399
+Punjab,Ludhiana,2023,Q4,Recharge & Bills,502407,2420937787
+Punjab,Ludhiana,2023,Q4,Financial Services,232733,345129693
+Punjab,Ludhiana,2023,Q4,Others,514835,2990589300
+Karnataka,Bengaluru Urban,2024,Q1,Peer to Peer,171083,976336940
+Karnataka,Bengaluru Urban,2024,Q1,Merchant Payments,168123,692723069
+Karnataka,Bengaluru Urban,2024,Q1,Recharge & Bills,162926,362660087
+Karnataka,Bengaluru Urban,2024,Q1,Financial Services,300609,880344528
+Karnataka,Bengaluru Urban,2024,Q1,Others,279506,557827998
+Karnataka,Mysuru,2024,Q1,Peer to Peer,228418,1213867759
+Karnataka,Mysuru,2024,Q1,Merchant Payments,465073,1733002212
+Karnataka,Mysuru,2024,Q1,Recharge & Bills,353134,1280043862
+Karnataka,Mysuru,2024,Q1,Financial Services,209509,389528874
+Karnataka,Mysuru,2024,Q1,Others,178198,284942486
+Maharashtra,Mumbai Suburban,2024,Q1,Peer to Peer,1087784,5174941749
+Maharashtra,Mumbai Suburban,2024,Q1,Merchant Payments,879429,1303730067
+Maharashtra,Mumbai Suburban,2024,Q1,Recharge & Bills,313464,1751764978
+Maharashtra,Mumbai Suburban,2024,Q1,Financial Services,870306,4301046954
+Maharashtra,Mumbai Suburban,2024,Q1,Others,741489,1045501404
+Maharashtra,Pune,2024,Q1,Peer to Peer,380002,793143126
+Maharashtra,Pune,2024,Q1,Merchant Payments,359440,709106373
+Maharashtra,Pune,2024,Q1,Recharge & Bills,192238,805073756
+Maharashtra,Pune,2024,Q1,Financial Services,261670,1012498697
+Maharashtra,Pune,2024,Q1,Others,306803,1815852617
+Maharashtra,Thane,2024,Q1,Peer to Peer,404608,1155898067
+Maharashtra,Thane,2024,Q1,Merchant Payments,526495,2397561178
+Maharashtra,Thane,2024,Q1,Recharge & Bills,394885,1870455014
+Maharashtra,Thane,2024,Q1,Financial Services,517360,2856167103
+Maharashtra,Thane,2024,Q1,Others,422763,1985143074
+Tamil Nadu,Chennai,2024,Q1,Peer to Peer,544114,487260459
+Tamil Nadu,Chennai,2024,Q1,Merchant Payments,488556,925236056
+Tamil Nadu,Chennai,2024,Q1,Recharge & Bills,403011,1948229580
+Tamil Nadu,Chennai,2024,Q1,Financial Services,776475,913573009
+Tamil Nadu,Chennai,2024,Q1,Others,521111,2808357918
+Tamil Nadu,Coimbatore,2024,Q1,Peer to Peer,272226,329014571
+Tamil Nadu,Coimbatore,2024,Q1,Merchant Payments,572726,853431567
+Tamil Nadu,Coimbatore,2024,Q1,Recharge & Bills,713687,3129672964
+Tamil Nadu,Coimbatore,2024,Q1,Financial Services,906226,1668163847
+Tamil Nadu,Coimbatore,2024,Q1,Others,383166,514880373
+Telangana,Hyderabad,2024,Q1,Peer to Peer,561165,2248219932
+Telangana,Hyderabad,2024,Q1,Merchant Payments,572607,1347886305
+Telangana,Hyderabad,2024,Q1,Recharge & Bills,775553,4440988965
+Telangana,Hyderabad,2024,Q1,Financial Services,580391,2828708596
+Telangana,Hyderabad,2024,Q1,Others,572175,1898975545
+Gujarat,Ahmedabad,2024,Q1,Peer to Peer,1293325,4717377531
+Gujarat,Ahmedabad,2024,Q1,Merchant Payments,1209154,3811320007
+Gujarat,Ahmedabad,2024,Q1,Recharge & Bills,1020527,3609903867
+Gujarat,Ahmedabad,2024,Q1,Financial Services,1116091,1366626539
+Gujarat,Ahmedabad,2024,Q1,Others,387253,807398037
+Gujarat,Surat,2024,Q1,Peer to Peer,1429950,2773978214
+Gujarat,Surat,2024,Q1,Merchant Payments,1557365,3974174516
+Gujarat,Surat,2024,Q1,Recharge & Bills,585669,2873545261
+Gujarat,Surat,2024,Q1,Financial Services,1169105,3963988136
+Gujarat,Surat,2024,Q1,Others,1042592,4733210506
+Rajasthan,Jaipur,2024,Q1,Peer to Peer,719125,4220490290
+Rajasthan,Jaipur,2024,Q1,Merchant Payments,526631,967748050
+Rajasthan,Jaipur,2024,Q1,Recharge & Bills,543267,638573267
+Rajasthan,Jaipur,2024,Q1,Financial Services,181890,389235691
+Rajasthan,Jaipur,2024,Q1,Others,422207,2244037394
+West Bengal,Kolkata,2024,Q1,Peer to Peer,716540,3726348728
+West Bengal,Kolkata,2024,Q1,Merchant Payments,930694,4303362976
+West Bengal,Kolkata,2024,Q1,Recharge & Bills,1070499,3666666094
+West Bengal,Kolkata,2024,Q1,Financial Services,844709,2933487264
+West Bengal,Kolkata,2024,Q1,Others,889739,847788800
+Delhi,New Delhi,2024,Q1,Peer to Peer,1198867,6404108745
+Delhi,New Delhi,2024,Q1,Merchant Payments,1832829,5485563392
+Delhi,New Delhi,2024,Q1,Recharge & Bills,877560,3405127362
+Delhi,New Delhi,2024,Q1,Financial Services,1850685,3507868636
+Delhi,New Delhi,2024,Q1,Others,1407564,5748650634
+Uttar Pradesh,Lucknow,2024,Q1,Peer to Peer,597951,2891213318
+Uttar Pradesh,Lucknow,2024,Q1,Merchant Payments,788452,3098338820
+Uttar Pradesh,Lucknow,2024,Q1,Recharge & Bills,1043809,2858797568
+Uttar Pradesh,Lucknow,2024,Q1,Financial Services,909039,2679630719
+Uttar Pradesh,Lucknow,2024,Q1,Others,410662,1262071107
+Kerala,Ernakulam,2024,Q1,Peer to Peer,867225,3015384894
+Kerala,Ernakulam,2024,Q1,Merchant Payments,766573,2976866987
+Kerala,Ernakulam,2024,Q1,Recharge & Bills,537711,1523670789
+Kerala,Ernakulam,2024,Q1,Financial Services,1480113,3170836977
+Kerala,Ernakulam,2024,Q1,Others,1114472,2776136750
+Andhra Pradesh,Visakhapatnam,2024,Q1,Peer to Peer,189358,542062050
+Andhra Pradesh,Visakhapatnam,2024,Q1,Merchant Payments,112836,227963134
+Andhra Pradesh,Visakhapatnam,2024,Q1,Recharge & Bills,249655,773562694
+Andhra Pradesh,Visakhapatnam,2024,Q1,Financial Services,132694,415815675
+Andhra Pradesh,Visakhapatnam,2024,Q1,Others,204311,318303085
+Bihar,Patna,2024,Q1,Peer to Peer,251415,1007961435
+Bihar,Patna,2024,Q1,Merchant Payments,462722,772106221
+Bihar,Patna,2024,Q1,Recharge & Bills,214006,212013908
+Bihar,Patna,2024,Q1,Financial Services,476388,2025498658
+Bihar,Patna,2024,Q1,Others,355632,1845618530
+Madhya Pradesh,Indore,2024,Q1,Peer to Peer,1135853,6013119597
+Madhya Pradesh,Indore,2024,Q1,Merchant Payments,1306799,4714290938
+Madhya Pradesh,Indore,2024,Q1,Recharge & Bills,505451,2997730558
+Madhya Pradesh,Indore,2024,Q1,Financial Services,641239,1283684006
+Madhya Pradesh,Indore,2024,Q1,Others,532230,2197053651
+Odisha,Khordha,2024,Q1,Peer to Peer,216872,1226660582
+Odisha,Khordha,2024,Q1,Merchant Payments,177454,610019597
+Odisha,Khordha,2024,Q1,Recharge & Bills,97895,153830699
+Odisha,Khordha,2024,Q1,Financial Services,371721,2162902212
+Odisha,Khordha,2024,Q1,Others,87281,501815239
+Punjab,Ludhiana,2024,Q1,Peer to Peer,997116,3805576567
+Punjab,Ludhiana,2024,Q1,Merchant Payments,432437,1519149556
+Punjab,Ludhiana,2024,Q1,Recharge & Bills,501898,1790608416
+Punjab,Ludhiana,2024,Q1,Financial Services,331513,493992891
+Punjab,Ludhiana,2024,Q1,Others,345495,1964851802
+Karnataka,Bengaluru Urban,2024,Q2,Peer to Peer,834209,4874735861
+Karnataka,Bengaluru Urban,2024,Q2,Merchant Payments,335667,1442539343
+Karnataka,Bengaluru Urban,2024,Q2,Recharge & Bills,636625,3383241526
+Karnataka,Bengaluru Urban,2024,Q2,Financial Services,407282,1792714831
+Karnataka,Bengaluru Urban,2024,Q2,Others,975878,5574209223
+Karnataka,Mysuru,2024,Q2,Peer to Peer,163093,867378467
+Karnataka,Mysuru,2024,Q2,Merchant Payments,154665,148171035
+Karnataka,Mysuru,2024,Q2,Recharge & Bills,218953,960226943
+Karnataka,Mysuru,2024,Q2,Financial Services,173559,333495491
+Karnataka,Mysuru,2024,Q2,Others,170414,485355245
+Maharashtra,Mumbai Suburban,2024,Q2,Peer to Peer,1213945,3171532154
+Maharashtra,Mumbai Suburban,2024,Q2,Merchant Payments,633160,2498297653
+Maharashtra,Mumbai Suburban,2024,Q2,Recharge & Bills,853890,4530297231
+Maharashtra,Mumbai Suburban,2024,Q2,Financial Services,1792303,8446450788
+Maharashtra,Mumbai Suburban,2024,Q2,Others,537535,1236956780
+Maharashtra,Pune,2024,Q2,Peer to Peer,241072,602817999
+Maharashtra,Pune,2024,Q2,Merchant Payments,331746,1658995031
+Maharashtra,Pune,2024,Q2,Recharge & Bills,364336,1802964414
+Maharashtra,Pune,2024,Q2,Financial Services,251894,1272754366
+Maharashtra,Pune,2024,Q2,Others,143350,520553063
+Maharashtra,Thane,2024,Q2,Peer to Peer,335381,907406827
+Maharashtra,Thane,2024,Q2,Merchant Payments,374050,1651965445
+Maharashtra,Thane,2024,Q2,Recharge & Bills,369936,1159086004
+Maharashtra,Thane,2024,Q2,Financial Services,288363,790376833
+Maharashtra,Thane,2024,Q2,Others,282813,333894345
+Tamil Nadu,Chennai,2024,Q2,Peer to Peer,827744,3328648168
+Tamil Nadu,Chennai,2024,Q2,Merchant Payments,652054,1809375552
+Tamil Nadu,Chennai,2024,Q2,Recharge & Bills,995197,3482418503
+Tamil Nadu,Chennai,2024,Q2,Financial Services,665517,621152799
+Tamil Nadu,Chennai,2024,Q2,Others,547142,1519422754
+Tamil Nadu,Coimbatore,2024,Q2,Peer to Peer,598451,1244516093
+Tamil Nadu,Coimbatore,2024,Q2,Merchant Payments,562142,1602498021
+Tamil Nadu,Coimbatore,2024,Q2,Recharge & Bills,615025,2880625634
+Tamil Nadu,Coimbatore,2024,Q2,Financial Services,735801,2582968698
+Tamil Nadu,Coimbatore,2024,Q2,Others,813543,2473563560
+Telangana,Hyderabad,2024,Q2,Peer to Peer,473793,2591533456
+Telangana,Hyderabad,2024,Q2,Merchant Payments,270980,1523064668
+Telangana,Hyderabad,2024,Q2,Recharge & Bills,179002,1012984371
+Telangana,Hyderabad,2024,Q2,Financial Services,325269,431758267
+Telangana,Hyderabad,2024,Q2,Others,392665,838433289
+Gujarat,Ahmedabad,2024,Q2,Peer to Peer,254233,1264995952
+Gujarat,Ahmedabad,2024,Q2,Merchant Payments,351898,851170894
+Gujarat,Ahmedabad,2024,Q2,Recharge & Bills,381876,1727600725
+Gujarat,Ahmedabad,2024,Q2,Financial Services,239631,707020560
+Gujarat,Ahmedabad,2024,Q2,Others,176140,306831761
+Gujarat,Surat,2024,Q2,Peer to Peer,108867,384393002
+Gujarat,Surat,2024,Q2,Merchant Payments,229101,310605971
+Gujarat,Surat,2024,Q2,Recharge & Bills,196802,420000358
+Gujarat,Surat,2024,Q2,Financial Services,286956,951097687
+Gujarat,Surat,2024,Q2,Others,251193,919662290
+Rajasthan,Jaipur,2024,Q2,Peer to Peer,668141,924695512
+Rajasthan,Jaipur,2024,Q2,Merchant Payments,242702,999331084
+Rajasthan,Jaipur,2024,Q2,Recharge & Bills,658945,2560924216
+Rajasthan,Jaipur,2024,Q2,Financial Services,885154,3684321415
+Rajasthan,Jaipur,2024,Q2,Others,382526,1023646116
+West Bengal,Kolkata,2024,Q2,Peer to Peer,499029,1013890646
+West Bengal,Kolkata,2024,Q2,Merchant Payments,827075,1843543049
+West Bengal,Kolkata,2024,Q2,Recharge & Bills,859403,2581164417
+West Bengal,Kolkata,2024,Q2,Financial Services,740302,960011516
+West Bengal,Kolkata,2024,Q2,Others,706745,2225675650
+Delhi,New Delhi,2024,Q2,Peer to Peer,512785,1037479452
+Delhi,New Delhi,2024,Q2,Merchant Payments,1330306,4335518100
+Delhi,New Delhi,2024,Q2,Recharge & Bills,949208,1640154556
+Delhi,New Delhi,2024,Q2,Financial Services,694589,1387288770
+Delhi,New Delhi,2024,Q2,Others,573508,2361359616
+Uttar Pradesh,Lucknow,2024,Q2,Peer to Peer,1136477,4422346746
+Uttar Pradesh,Lucknow,2024,Q2,Merchant Payments,1311547,7785978705
+Uttar Pradesh,Lucknow,2024,Q2,Recharge & Bills,715647,3159403796
+Uttar Pradesh,Lucknow,2024,Q2,Financial Services,1158659,3506841355
+Uttar Pradesh,Lucknow,2024,Q2,Others,1676751,7378824447
+Kerala,Ernakulam,2024,Q2,Peer to Peer,1051456,5317503926
+Kerala,Ernakulam,2024,Q2,Merchant Payments,1483874,3789192586
+Kerala,Ernakulam,2024,Q2,Recharge & Bills,1982568,9551295296
+Kerala,Ernakulam,2024,Q2,Financial Services,925762,3847010614
+Kerala,Ernakulam,2024,Q2,Others,1471553,4247162648
+Andhra Pradesh,Visakhapatnam,2024,Q2,Peer to Peer,195073,782088636
+Andhra Pradesh,Visakhapatnam,2024,Q2,Merchant Payments,225210,1154356237
+Andhra Pradesh,Visakhapatnam,2024,Q2,Recharge & Bills,294474,342663006
+Andhra Pradesh,Visakhapatnam,2024,Q2,Financial Services,285501,630947694
+Andhra Pradesh,Visakhapatnam,2024,Q2,Others,271063,1175515128
+Bihar,Patna,2024,Q2,Peer to Peer,428995,1086048009
+Bihar,Patna,2024,Q2,Merchant Payments,667573,3985093498
+Bihar,Patna,2024,Q2,Recharge & Bills,662287,2450775671
+Bihar,Patna,2024,Q2,Financial Services,709851,2285059479
+Bihar,Patna,2024,Q2,Others,246379,917501461
+Madhya Pradesh,Indore,2024,Q2,Peer to Peer,1295479,5313785705
+Madhya Pradesh,Indore,2024,Q2,Merchant Payments,1082483,1825591643
+Madhya Pradesh,Indore,2024,Q2,Recharge & Bills,726823,2179003281
+Madhya Pradesh,Indore,2024,Q2,Financial Services,1151449,928563863
+Madhya Pradesh,Indore,2024,Q2,Others,614958,3629746023
+Odisha,Khordha,2024,Q2,Peer to Peer,698005,1410067000
+Odisha,Khordha,2024,Q2,Merchant Payments,396854,632015103
+Odisha,Khordha,2024,Q2,Recharge & Bills,735262,4132470245
+Odisha,Khordha,2024,Q2,Financial Services,477091,2470650633
+Odisha,Khordha,2024,Q2,Others,466252,1884891585
+Punjab,Ludhiana,2024,Q2,Peer to Peer,1385626,2028709042
+Punjab,Ludhiana,2024,Q2,Merchant Payments,1478914,7197203093
+Punjab,Ludhiana,2024,Q2,Recharge & Bills,1324320,1308473158
+Punjab,Ludhiana,2024,Q2,Financial Services,789848,1712536873
+Punjab,Ludhiana,2024,Q2,Others,864966,1086174379
+Karnataka,Bengaluru Urban,2024,Q3,Peer to Peer,1141220,2726062359
+Karnataka,Bengaluru Urban,2024,Q3,Merchant Payments,930695,2908843675
+Karnataka,Bengaluru Urban,2024,Q3,Recharge & Bills,1204037,4191894577
+Karnataka,Bengaluru Urban,2024,Q3,Financial Services,1632009,5523061359
+Karnataka,Bengaluru Urban,2024,Q3,Others,1729694,9041819332
+Karnataka,Mysuru,2024,Q3,Peer to Peer,1070663,3861463472
+Karnataka,Mysuru,2024,Q3,Merchant Payments,1426953,6145001565
+Karnataka,Mysuru,2024,Q3,Recharge & Bills,1279558,5823773563
+Karnataka,Mysuru,2024,Q3,Financial Services,675575,1285152370
+Karnataka,Mysuru,2024,Q3,Others,1721508,4264425769
+Maharashtra,Mumbai Suburban,2024,Q3,Peer to Peer,1040676,6112070231
+Maharashtra,Mumbai Suburban,2024,Q3,Merchant Payments,1518367,7708595799
+Maharashtra,Mumbai Suburban,2024,Q3,Recharge & Bills,694686,3669661641
+Maharashtra,Mumbai Suburban,2024,Q3,Financial Services,1974856,6581645994
+Maharashtra,Mumbai Suburban,2024,Q3,Others,1462122,6984572825
+Maharashtra,Pune,2024,Q3,Peer to Peer,1042814,6000922324
+Maharashtra,Pune,2024,Q3,Merchant Payments,1905280,8125630153
+Maharashtra,Pune,2024,Q3,Recharge & Bills,710227,2334386120
+Maharashtra,Pune,2024,Q3,Financial Services,1363181,2738994684
+Maharashtra,Pune,2024,Q3,Others,639220,3093161851
+Maharashtra,Thane,2024,Q3,Peer to Peer,1162099,2813957525
+Maharashtra,Thane,2024,Q3,Merchant Payments,1279528,3947933462
+Maharashtra,Thane,2024,Q3,Recharge & Bills,640947,2648583260
+Maharashtra,Thane,2024,Q3,Financial Services,816943,3285628221
+Maharashtra,Thane,2024,Q3,Others,1509237,2400485572
+Tamil Nadu,Chennai,2024,Q3,Peer to Peer,1192702,2143606055
+Tamil Nadu,Chennai,2024,Q3,Merchant Payments,703994,2337209570
+Tamil Nadu,Chennai,2024,Q3,Recharge & Bills,1455721,5854019408
+Tamil Nadu,Chennai,2024,Q3,Financial Services,822608,2498880185
+Tamil Nadu,Chennai,2024,Q3,Others,647056,768751079
+Tamil Nadu,Coimbatore,2024,Q3,Peer to Peer,556482,959589334
+Tamil Nadu,Coimbatore,2024,Q3,Merchant Payments,978766,3928638218
+Tamil Nadu,Coimbatore,2024,Q3,Recharge & Bills,920878,1832779230
+Tamil Nadu,Coimbatore,2024,Q3,Financial Services,524043,1020926777
+Tamil Nadu,Coimbatore,2024,Q3,Others,465696,1960469835
+Telangana,Hyderabad,2024,Q3,Peer to Peer,518422,767105901
+Telangana,Hyderabad,2024,Q3,Merchant Payments,848919,2664655018
+Telangana,Hyderabad,2024,Q3,Recharge & Bills,352312,955592968
+Telangana,Hyderabad,2024,Q3,Financial Services,509843,2601829297
+Telangana,Hyderabad,2024,Q3,Others,739124,3548080093
+Gujarat,Ahmedabad,2024,Q3,Peer to Peer,697913,2305199372
+Gujarat,Ahmedabad,2024,Q3,Merchant Payments,309051,664777566
+Gujarat,Ahmedabad,2024,Q3,Recharge & Bills,1035026,1565963773
+Gujarat,Ahmedabad,2024,Q3,Financial Services,814637,1563328918
+Gujarat,Ahmedabad,2024,Q3,Others,302123,620635441
+Gujarat,Surat,2024,Q3,Peer to Peer,474597,484892284
+Gujarat,Surat,2024,Q3,Merchant Payments,878026,1916226692
+Gujarat,Surat,2024,Q3,Recharge & Bills,1239230,4209089235
+Gujarat,Surat,2024,Q3,Financial Services,739440,1165384389
+Gujarat,Surat,2024,Q3,Others,556894,2949440958
+Rajasthan,Jaipur,2024,Q3,Peer to Peer,1636906,8210011430
+Rajasthan,Jaipur,2024,Q3,Merchant Payments,1571932,8283671687
+Rajasthan,Jaipur,2024,Q3,Recharge & Bills,1189148,6864184868
+Rajasthan,Jaipur,2024,Q3,Financial Services,741508,987078805
+Rajasthan,Jaipur,2024,Q3,Others,1648961,9403566065
+West Bengal,Kolkata,2024,Q3,Peer to Peer,449326,954497485
+West Bengal,Kolkata,2024,Q3,Merchant Payments,696225,696097600
+West Bengal,Kolkata,2024,Q3,Recharge & Bills,733505,2346983343
+West Bengal,Kolkata,2024,Q3,Financial Services,571529,2416790616
+West Bengal,Kolkata,2024,Q3,Others,729437,2998483799
+Delhi,New Delhi,2024,Q3,Peer to Peer,1374106,4319120504
+Delhi,New Delhi,2024,Q3,Merchant Payments,1366073,1843660447
+Delhi,New Delhi,2024,Q3,Recharge & Bills,1488704,4622455775
+Delhi,New Delhi,2024,Q3,Financial Services,398812,397900160
+Delhi,New Delhi,2024,Q3,Others,1208169,5106911972
+Uttar Pradesh,Lucknow,2024,Q3,Peer to Peer,642245,632591099
+Uttar Pradesh,Lucknow,2024,Q3,Merchant Payments,1286965,3623443784
+Uttar Pradesh,Lucknow,2024,Q3,Recharge & Bills,1212402,7221381204
+Uttar Pradesh,Lucknow,2024,Q3,Financial Services,2025958,11548041691
+Uttar Pradesh,Lucknow,2024,Q3,Others,1727101,4568484514
+Kerala,Ernakulam,2024,Q3,Peer to Peer,82097,347563736
+Kerala,Ernakulam,2024,Q3,Merchant Payments,220622,480567980
+Kerala,Ernakulam,2024,Q3,Recharge & Bills,65987,80985361
+Kerala,Ernakulam,2024,Q3,Financial Services,262948,614328789
+Kerala,Ernakulam,2024,Q3,Others,221631,897217819
+Andhra Pradesh,Visakhapatnam,2024,Q3,Peer to Peer,335494,713981596
+Andhra Pradesh,Visakhapatnam,2024,Q3,Merchant Payments,609257,706812688
+Andhra Pradesh,Visakhapatnam,2024,Q3,Recharge & Bills,1373947,4516064221
+Andhra Pradesh,Visakhapatnam,2024,Q3,Financial Services,1303931,3227908074
+Andhra Pradesh,Visakhapatnam,2024,Q3,Others,461069,1506103914
+Bihar,Patna,2024,Q3,Peer to Peer,1072117,4104704811
+Bihar,Patna,2024,Q3,Merchant Payments,1246620,6259531956
+Bihar,Patna,2024,Q3,Recharge & Bills,1137288,1667375527
+Bihar,Patna,2024,Q3,Financial Services,757452,4261451409
+Bihar,Patna,2024,Q3,Others,621791,1700765350
+Madhya Pradesh,Indore,2024,Q3,Peer to Peer,705190,1989337148
+Madhya Pradesh,Indore,2024,Q3,Merchant Payments,383244,852225354
+Madhya Pradesh,Indore,2024,Q3,Recharge & Bills,1020319,4402786509
+Madhya Pradesh,Indore,2024,Q3,Financial Services,660162,571777813
+Madhya Pradesh,Indore,2024,Q3,Others,1073724,4607957048
+Odisha,Khordha,2024,Q3,Peer to Peer,1104101,5743394904
+Odisha,Khordha,2024,Q3,Merchant Payments,1158995,2447395622
+Odisha,Khordha,2024,Q3,Recharge & Bills,1002693,3203408996
+Odisha,Khordha,2024,Q3,Financial Services,1085626,4981016583
+Odisha,Khordha,2024,Q3,Others,1023108,4309373412
+Punjab,Ludhiana,2024,Q3,Peer to Peer,350376,771010359
+Punjab,Ludhiana,2024,Q3,Merchant Payments,279054,1279553371
+Punjab,Ludhiana,2024,Q3,Recharge & Bills,134957,588891574
+Punjab,Ludhiana,2024,Q3,Financial Services,129591,754047867
+Punjab,Ludhiana,2024,Q3,Others,261973,414838374
+Karnataka,Bengaluru Urban,2024,Q4,Peer to Peer,1132860,4100537971
+Karnataka,Bengaluru Urban,2024,Q4,Merchant Payments,976043,3360979517
+Karnataka,Bengaluru Urban,2024,Q4,Recharge & Bills,653721,2443683859
+Karnataka,Bengaluru Urban,2024,Q4,Financial Services,1084516,5792702712
+Karnataka,Bengaluru Urban,2024,Q4,Others,1026619,4884480722
+Karnataka,Mysuru,2024,Q4,Peer to Peer,959037,813766317
+Karnataka,Mysuru,2024,Q4,Merchant Payments,687116,3145342832
+Karnataka,Mysuru,2024,Q4,Recharge & Bills,1630053,2144703305
+Karnataka,Mysuru,2024,Q4,Financial Services,883029,4380149710
+Karnataka,Mysuru,2024,Q4,Others,633152,2334077958
+Maharashtra,Mumbai Suburban,2024,Q4,Peer to Peer,1332508,5327216210
+Maharashtra,Mumbai Suburban,2024,Q4,Merchant Payments,1179963,3246492973
+Maharashtra,Mumbai Suburban,2024,Q4,Recharge & Bills,1001097,3529495301
+Maharashtra,Mumbai Suburban,2024,Q4,Financial Services,1371989,7090182174
+Maharashtra,Mumbai Suburban,2024,Q4,Others,1353564,1160497578
+Maharashtra,Pune,2024,Q4,Peer to Peer,1913582,8281159823
+Maharashtra,Pune,2024,Q4,Merchant Payments,1909207,9886343380
+Maharashtra,Pune,2024,Q4,Recharge & Bills,1390539,4742657289
+Maharashtra,Pune,2024,Q4,Financial Services,763657,2141259551
+Maharashtra,Pune,2024,Q4,Others,1704422,8280216445
+Maharashtra,Thane,2024,Q4,Peer to Peer,736010,2087275511
+Maharashtra,Thane,2024,Q4,Merchant Payments,586694,2591553162
+Maharashtra,Thane,2024,Q4,Recharge & Bills,247875,996919676
+Maharashtra,Thane,2024,Q4,Financial Services,539415,2659222157
+Maharashtra,Thane,2024,Q4,Others,322170,1243141846
+Tamil Nadu,Chennai,2024,Q4,Peer to Peer,783410,3573685142
+Tamil Nadu,Chennai,2024,Q4,Merchant Payments,389014,767245126
+Tamil Nadu,Chennai,2024,Q4,Recharge & Bills,970745,1043143739
+Tamil Nadu,Chennai,2024,Q4,Financial Services,760568,2978930848
+Tamil Nadu,Chennai,2024,Q4,Others,872821,802341244
+Tamil Nadu,Coimbatore,2024,Q4,Peer to Peer,474918,747900214
+Tamil Nadu,Coimbatore,2024,Q4,Merchant Payments,504919,2362420614
+Tamil Nadu,Coimbatore,2024,Q4,Recharge & Bills,650815,1230807252
+Tamil Nadu,Coimbatore,2024,Q4,Financial Services,570962,2001531385
+Tamil Nadu,Coimbatore,2024,Q4,Others,341000,489798466
+Telangana,Hyderabad,2024,Q4,Peer to Peer,451566,1233404848
+Telangana,Hyderabad,2024,Q4,Merchant Payments,304497,1512469473
+Telangana,Hyderabad,2024,Q4,Recharge & Bills,901925,4162205579
+Telangana,Hyderabad,2024,Q4,Financial Services,505523,860448871
+Telangana,Hyderabad,2024,Q4,Others,792431,2678468444
+Gujarat,Ahmedabad,2024,Q4,Peer to Peer,411868,1207393276
+Gujarat,Ahmedabad,2024,Q4,Merchant Payments,1128526,3155281222
+Gujarat,Ahmedabad,2024,Q4,Recharge & Bills,862381,3325686671
+Gujarat,Ahmedabad,2024,Q4,Financial Services,477568,1281613088
+Gujarat,Ahmedabad,2024,Q4,Others,626603,586640068
+Gujarat,Surat,2024,Q4,Peer to Peer,1202364,4628730205
+Gujarat,Surat,2024,Q4,Merchant Payments,1354837,7633162495
+Gujarat,Surat,2024,Q4,Recharge & Bills,1470576,1605733313
+Gujarat,Surat,2024,Q4,Financial Services,1566190,3089802992
+Gujarat,Surat,2024,Q4,Others,917626,2937330581
+Rajasthan,Jaipur,2024,Q4,Peer to Peer,952528,3031488762
+Rajasthan,Jaipur,2024,Q4,Merchant Payments,675444,1009178081
+Rajasthan,Jaipur,2024,Q4,Recharge & Bills,326683,1497934462
+Rajasthan,Jaipur,2024,Q4,Financial Services,687138,2110629334
+Rajasthan,Jaipur,2024,Q4,Others,889137,4250667980
+West Bengal,Kolkata,2024,Q4,Peer to Peer,670680,994629789
+West Bengal,Kolkata,2024,Q4,Merchant Payments,893947,5003993397
+West Bengal,Kolkata,2024,Q4,Recharge & Bills,988114,859356478
+West Bengal,Kolkata,2024,Q4,Financial Services,744653,768402607
+West Bengal,Kolkata,2024,Q4,Others,427706,955385384
+Delhi,New Delhi,2024,Q4,Peer to Peer,636562,1335278065
+Delhi,New Delhi,2024,Q4,Merchant Payments,300797,1428446139
+Delhi,New Delhi,2024,Q4,Recharge & Bills,394909,1910923144
+Delhi,New Delhi,2024,Q4,Financial Services,191443,638533278
+Delhi,New Delhi,2024,Q4,Others,174635,196603499
+Uttar Pradesh,Lucknow,2024,Q4,Peer to Peer,408299,1061081858
+Uttar Pradesh,Lucknow,2024,Q4,Merchant Payments,290892,1400255235
+Uttar Pradesh,Lucknow,2024,Q4,Recharge & Bills,182065,369824703
+Uttar Pradesh,Lucknow,2024,Q4,Financial Services,489388,1786886271
+Uttar Pradesh,Lucknow,2024,Q4,Others,201837,1087317151
+Kerala,Ernakulam,2024,Q4,Peer to Peer,538104,1602325872
+Kerala,Ernakulam,2024,Q4,Merchant Payments,859064,3951925503
+Kerala,Ernakulam,2024,Q4,Recharge & Bills,1972373,4208957838
+Kerala,Ernakulam,2024,Q4,Financial Services,1467355,2685417669
+Kerala,Ernakulam,2024,Q4,Others,1330195,4273183505
+Andhra Pradesh,Visakhapatnam,2024,Q4,Peer to Peer,683160,951845517
+Andhra Pradesh,Visakhapatnam,2024,Q4,Merchant Payments,473432,933441272
+Andhra Pradesh,Visakhapatnam,2024,Q4,Recharge & Bills,578920,3023816970
+Andhra Pradesh,Visakhapatnam,2024,Q4,Financial Services,907124,3194557576
+Andhra Pradesh,Visakhapatnam,2024,Q4,Others,434844,2292813441
+Bihar,Patna,2024,Q4,Peer to Peer,360440,1772225787
+Bihar,Patna,2024,Q4,Merchant Payments,363143,1447880496
+Bihar,Patna,2024,Q4,Recharge & Bills,224487,1168225271
+Bihar,Patna,2024,Q4,Financial Services,311492,477514140
+Bihar,Patna,2024,Q4,Others,412708,793914145
+Madhya Pradesh,Indore,2024,Q4,Peer to Peer,859294,3596198691
+Madhya Pradesh,Indore,2024,Q4,Merchant Payments,1021509,1147992398
+Madhya Pradesh,Indore,2024,Q4,Recharge & Bills,981547,4901157466
+Madhya Pradesh,Indore,2024,Q4,Financial Services,916908,981251288
+Madhya Pradesh,Indore,2024,Q4,Others,1313797,2426703490
+Odisha,Khordha,2024,Q4,Peer to Peer,1691542,6145724514
+Odisha,Khordha,2024,Q4,Merchant Payments,1526923,7209153080
+Odisha,Khordha,2024,Q4,Recharge & Bills,454929,662613037
+Odisha,Khordha,2024,Q4,Financial Services,1383896,2270174853
+Odisha,Khordha,2024,Q4,Others,798827,4571301376
+Punjab,Ludhiana,2024,Q4,Peer to Peer,1198325,4435599797
+Punjab,Ludhiana,2024,Q4,Merchant Payments,971466,1252792773
+Punjab,Ludhiana,2024,Q4,Recharge & Bills,732436,1661634100
+Punjab,Ludhiana,2024,Q4,Financial Services,786302,3893287685
+Punjab,Ludhiana,2024,Q4,Others,764790,2408188693
